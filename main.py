@@ -4,13 +4,14 @@
 from pathlib import Path
 
 TEXT = (
-    "Bake this 1 kg high-protein pizza tonight. Dough 350 g (200 g flour + "
-    "150 g Greek yogurt) gives about 32 g protein. Sauce 150 g crushed "
-    "tomato blended with 100 g cottage cheese adds about 14 g. Then 200 g "
-    "grilled chicken breast adds about 62 g, 150 g low-fat mozzarella about "
-    "36 g, and 100 g turkey pepperoni with peppers about 20 g. Total about "
-    "164 g protein in the kilo. Stretch, sauce, cheese, top, and bake "
-    "12 minutes at 250 C in a home oven. Real pizza, shop-bought ingredients."
+    "Bake this 1 kg high-protein pizza tonight: chewy Greek-yogurt crust, "
+    "garlicky tomato sauce, bubbling mozzarella, smoky chicken. Dough 350 g "
+    "(200 g flour + 150 g Greek yogurt) ~32 g protein; sauce 150 g crushed "
+    "tomato blended with 100 g cottage cheese ~14 g; 200 g grilled chicken "
+    "breast ~62 g; 150 g low-fat mozzarella ~36 g; 100 g turkey pepperoni "
+    "and peppers ~20 g. Total ~164 g protein in the kilo, ~20 g a slice. "
+    "Stretch, sauce, cheese, top, bake 12 min at 250 C on a hot tray. "
+    "Crispy edges, juicy centre, zero cardboard gym-food taste."
 )
 
 
